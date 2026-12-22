@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Astrolub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="../images/logo.png" alt="Astrolub Logo" class="logo-img">
+            <span>Astrolub</span>
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Open menu">&#9776;</button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="prestations.html">Sessions</a></li>
+                <li><a href="tarifs.html">Pricing</a></li>
+                <li><a href="flyer-tarif.html" target="_blank" rel="noopener">Flyer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="../tarifs.html" class="lang-switch">FR</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Service Pricing</h1>
+        <p><strong>ASTROLUB — Olivier Becker</strong> | Tel: <a href="tel:+33652216163" style="color:#FFD700;">+33 6 52 21 61 63</a> | Website: <strong>astrolub.fr</strong></p>
+        <p>Astronomical observations and/or talks — <strong>Seminars &amp; Private Groups</strong>.</p>
+
+        <section class="info-card" style="margin: 22px 0;">
+            <h2>General Conditions</h2>
+            <ul>
+                <li>All prices include <strong>VAT (TTC)</strong>, equipment insurance, and travel within a <strong>20 km radius around Coustellet</strong> (for further locations, additional travel fees may apply).</li>
+                <li><strong>Weather cancellation:</strong> decided by noon at the latest on the day of the event; in case of bad weather, no fee is charged.</li>
+                <li><strong>Repeated collaboration:</strong> we will propose a tailored rate with you.</li>
+                <li><strong>Children:</strong> children under 10 are invited for free, though observing through the telescope can sometimes be difficult for them.</li>
+                <li><strong>Indicative duration:</strong> between <strong>2 and 5 hours</strong> depending on setup and participant interest.</li>
+                <li><strong>Accessibility:</strong> activity accessible to people with reduced mobility.</li>
+            </ul>
+        </section>
+
+        <section class="info-grid" aria-label="Packages and rates">
+            <article class="info-card">
+                <h2>Option 1 (max 15 people)</h2>
+                <ul>
+                    <li>1 telescope, 1 guide, single language</li>
+                    <li>Short talk or discussion (optional) to prepare for the observation</li>
+                    <li>Laser-guided tour of famous stars and constellations</li>
+                    <li>Telescope observation (no time limit)</li>
+                    <li>Smartphone photo contest (if the Moon is visible)</li>
+                </ul>
+                <table style="width:100%; border-collapse:collapse; margin-top:18px; color:#f4f6ff;">
+                    <tr style="border-bottom:1px solid rgba(255,215,0,0.35);">
+                        <td style="padding:8px 4px;">2 to 5 people</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">250 €</td>
+                    </tr>
+                    <tr style="border-bottom:1px solid rgba(255,215,0,0.35);">
+                        <td style="padding:8px 4px;">6 to 10 people</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">280 €</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px 4px;">11 to 15 people</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">320 €</td>
+                    </tr>
+                </table>
+            </article>
+
+            <article class="info-card">
+                <h2>Option 2 (up to 40 people)</h2>
+                <ul>
+                    <li>2 telescopes, binoculars</li>
+                    <li>Simultaneous explanations available in <strong>French and English</strong></li>
+                    <li>Same program as Option 1</li>
+                </ul>
+                <table style="width:100%; border-collapse:collapse; margin-top:18px; color:#f4f6ff;">
+                    <tr style="border-bottom:1px solid rgba(255,215,0,0.35);">
+                        <td style="padding:8px 4px;">10 to 20 people</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">400 €</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px 4px;">Over 20 people</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">500 €</td>
+                    </tr>
+                </table>
+            </article>
+        </section>
+
+        <div style="margin-top: 25px; display: flex; flex-wrap: wrap; gap: 15px; align-items: center;">
+            <a href="flyer-tarif.html" target="_blank" rel="noopener" class="btn-gold">Open / print the double-sided flyer</a>
+            <a href="contact.html" class="btn-gold">Book an evening</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Astrolub — Maubec (Luberon)
+    </footer>
+
+    <script>
+        document.getElementById('hamburger-btn').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

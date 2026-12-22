@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarifs - Astrolub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="images/logo.png" alt="Logo Astrolub" class="logo-img">
+            <span>Astrolub</span>
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Ouvrir le menu">&#9776;</button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="prestations.html">Prestations</a></li>
+                <li><a href="tarifs.html">Tarifs</a></li>
+                <li><a href="flyer-tarif.html" target="_blank" rel="noopener">Flyer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="en/tarifs.html" class="lang-switch">EN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Tarifs des prestations</h1>
+        <p><strong>ASTROLUB — Olivier Becker</strong> | Tél. : <a href="tel:+33652216163" style="color:#FFD700;">06 52 21 61 63</a> | Site web : <strong>astrolub.fr</strong></p>
+        <p>Observations astronomiques et/ou conférences — <strong>Séminaires &amp; Groupes privés</strong>.</p>
+
+        <section class="info-card" style="margin: 22px 0;">
+            <h2>Conditions générales</h2>
+            <ul>
+                <li>Les tarifs indiqués sont <strong>TTC</strong>, assurance du matériel comprise, et déplacement inclus dans la limite de <strong>20 km autour de Coustellet</strong> (pour un lieu plus lointain, prévoir des frais de déplacement éventuels).</li>
+                <li><strong>Annulation météo :</strong> au plus tard à midi le jour de la prestation ; en cas de souci météorologique, aucune somme n'est due.</li>
+                <li><strong>Collaboration répétée :</strong> nous proposerons avec vous un tarif adapté.</li>
+                <li><strong>Enfants :</strong> les enfants de moins de 10 ans sont invités gratuitement, mais il leur est souvent difficile d'observer au télescope.</li>
+                <li><strong>Durée indicative :</strong> entre <strong>2 et 5 heures</strong> de présence selon la configuration et l'intérêt des participants.</li>
+                <li><strong>Accessibilité :</strong> activité accessible aux personnes à mobilité réduite.</li>
+            </ul>
+        </section>
+
+        <section class="info-grid" aria-label="Formules et tarifs">
+            <article class="info-card">
+                <h2>Version 1 (max 15 personnes)</h2>
+                <ul>
+                    <li>1 télescope, 1 intervenant, une seule langue</li>
+                    <li>Mini-conférence ou discussion (facultatif) afin de préparer l'observation</li>
+                    <li>Description des étoiles et constellations célèbres au laser</li>
+                    <li>Observation au télescope (pas de limite de durée)</li>
+                    <li>Concours de photos au smartphone (si la Lune est présente)</li>
+                </ul>
+                <table style="width:100%; border-collapse:collapse; margin-top:18px; color:#f4f6ff;">
+                    <tr style="border-bottom:1px solid rgba(255,215,0,0.35);">
+                        <td style="padding:8px 4px;">De 2 à 5 personnes</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">250 €</td>
+                    </tr>
+                    <tr style="border-bottom:1px solid rgba(255,215,0,0.35);">
+                        <td style="padding:8px 4px;">De 6 à 10 personnes</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">280 €</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px 4px;">De 11 à 15 personnes</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">320 €</td>
+                    </tr>
+                </table>
+            </article>
+
+            <article class="info-card">
+                <h2>Version 2 (jusqu'à 40 personnes)</h2>
+                <ul>
+                    <li>2 télescopes, jumelles</li>
+                    <li>Possibilité d'explications simultanées en <strong>français et en anglais</strong></li>
+                    <li>Déroulé identique à la version 1</li>
+                </ul>
+                <table style="width:100%; border-collapse:collapse; margin-top:18px; color:#f4f6ff;">
+                    <tr style="border-bottom:1px solid rgba(255,215,0,0.35);">
+                        <td style="padding:8px 4px;">De 10 à 20 personnes</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">400 €</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px 4px;">Au-delà de 20 personnes</td>
+                        <td style="padding:8px 4px; text-align:right; color:#FFD700; font-weight:700;">500 €</td>
+                    </tr>
+                </table>
+            </article>
+        </section>
+
+        <div style="margin-top: 25px; display: flex; flex-wrap: wrap; gap: 15px; align-items: center;">
+            <a href="flyer-tarif.html" target="_blank" rel="noopener" class="btn-gold">Ouvrir / imprimer le flyer (recto-verso)</a>
+            <a href="contact.html" class="btn-gold">Réserver une soirée</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Astrolub — Maubec (Luberon)
+    </footer>
+
+    <script>
+        document.getElementById('hamburger-btn').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

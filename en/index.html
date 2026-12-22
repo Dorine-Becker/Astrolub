@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Astrolub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="../images/logo.png" alt="Astrolub logo" class="logo-img">
+            <span>Astrolub</span>
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Open menu">&#9776;</button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="prestations.html">Sessions</a></li>
+                <li><a href="tarifs.html">Pricing</a></li>
+                <li><a href="flyer-tarif.html" target="_blank" rel="noopener">Flyer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="../index.html" class="lang-switch">FR</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <img src="../images/logo.png" alt="Astrolub" class="hero-logo">
+        <h1>A fine telescope at your place</h1>
+
+        <section class="split-section">
+            <div>
+                <p>The <strong>Astrolub</strong> association, based in the Luberon, organizes stargazing evenings at your venue for gatherings with friends, holiday rentals, hotels, corporate seminars, or village events. We can travel across the Vaucluse and surrounding areas.</p>
+                <p>Once a suitable date is chosen, we tailor the evening's flow to your needs.</p>
+            </div>
+            <div>
+                <img src="../images/portrait.jpg" alt="Olivier Becker - Astrolub" class="portrait-img">
+            </div>
+        </section>
+
+        <h2>Press &amp; Charity Project: A Telescope for the Hospital</h2>
+        <div class="gallery">
+            <figure>
+                <img src="../images/laprovence.png" alt="La Provence article about Astrolub">
+                <figcaption><em>La Provence</em> feature on the « A Telescope for the Hospital » project</figcaption>
+            </figure>
+            <figure>
+                <img src="../images/piano.png" alt="Piano under the stars poster">
+                <figcaption>« Piano under the stars » evening</figcaption>
+            </figure>
+        </div>
+
+        <p>Discover our fundraiser aimed at offering stargazing evenings to long-term patients, directly at the hospital.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; align-items: center;">
+            <a href="../images/leetchi.pdf" target="_blank" rel="noopener" class="btn-gold">Open the « A Telescope for the Hospital » poster (PDF)</a>
+            <a href="https://www.leetchi.com/fr/c/telescopes-a-lhopital-1143223?utm_source=copylink&amp;utm_medium=social_sharing" target="_blank" rel="noopener" class="btn-gold">support the Telescope for the Hospital project</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Astrolub — Maubec (Luberon)
+    </footer>
+
+    <script>
+        document.getElementById('hamburger-btn').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

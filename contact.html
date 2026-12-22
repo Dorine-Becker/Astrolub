@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Astrolub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="images/logo.png" alt="Logo Astrolub" class="logo-img">
+            <span>Astrolub</span>
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Ouvrir le menu">&#9776;</button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="prestations.html">Prestations</a></li>
+                <li><a href="tarifs.html">Tarifs</a></li>
+                <li><a href="flyer-tarif.html" target="_blank" rel="noopener">Flyer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="en/contact.html" class="lang-switch">EN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact</h1>
+        <div class="contact-info">
+            <p><strong>Téléphone :</strong> <a href="tel:+33652216163">+33 6 52 21 61 63</a></p>
+            <p><strong>E-mail :</strong> <a href="mailto:ovbecker@gmail.com">ovbecker@gmail.com</a></p>
+        </div>
+
+        <div class="split-section">
+            <div>
+                <form action="#" method="post">
+                    <div>
+                        <label for="nom">Nom :</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div>
+                        <label for="email">E-mail :</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div>
+                        <label for="message">Message :</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit">Envoyer</button>
+                </form>
+            </div>
+            <div>
+                <img src="images/canape.jpg" alt="Ambiance Astrolub">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Astrolub — Maubec (Luberon)
+    </footer>
+
+    <script>
+        document.getElementById('hamburger-btn').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

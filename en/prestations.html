@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sessions - Astrolub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="../images/logo.png" alt="Astrolub logo" class="logo-img">
+            <span>Astrolub</span>
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Open menu">&#9776;</button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="prestations.html">Sessions</a></li>
+                <li><a href="tarifs.html">Pricing</a></li>
+                <li><a href="flyer-tarif.html" target="_blank" rel="noopener">Flyer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="../prestations.html" class="lang-switch">FR</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Our Sessions</h1>
+        <p>Private stargazing evenings, group activities, gîtes, or events across the Luberon and Vaucluse.</p>
+
+        <section class="info-grid" aria-label="Practical information about stargazing evenings">
+            <article class="info-card">
+                <h2>What You Can See</h2>
+                <ul>
+                    <li><strong>The Moon</strong>: bright and dramatic, huge if you want strong magnification.</li>
+                    <li><strong>Saturn or Jupiter</strong>: visibility depends on the time of year, and we review potential targets in advance.</li>
+                    <li><strong>More delicate sights</strong>: distant galaxies, double stars, and more can be detected under good conditions.</li>
+                </ul>
+            </article>
+
+            <article class="info-card">
+                <h2>How It Works &amp; Conditions</h2>
+                <ul>
+                    <li><strong>Weather</strong>: in case of bad weather, we call around noon and decide together whether to cancel or reschedule; if we cancel, no fee is charged.</li>
+                    <li><strong>Languages</strong>: available in French or English.</li>
+                    <li><strong>Equipment</strong>: we can bring up to two instruments.</li>
+                    <li><strong>Laser</strong>: we usually do a laser tour of famous stars so you can spot them yourself.</li>
+                    <li><strong>Talks</strong>: a short « talk » or discussion is offered to share a few basics before observing.</li>
+                    <li><strong>Keepsakes</strong>: taking close-up photos of the Moon is a treat—and possible with your smartphone.</li>
+                </ul>
+            </article>
+        </section>
+
+        <h2>Locations &amp; Observing Settings</h2>
+        <div class="gallery">
+            <figure>
+                <img src="../images/maubec.jpg" alt="Stargazing in Maubec">
+                <figcaption>Evenings around Maubec</figcaption>
+            </figure>
+            <figure>
+                <img src="../images/grange.jpg" alt="Observing near a barn">
+                <figcaption>Outdoors or at your rental</figcaption>
+            </figure>
+            <figure>
+                <img src="../images/gazon1.jpg" alt="Observing site">
+                <figcaption>Setting up your observing spot</figcaption>
+            </figure>
+        </div>
+
+        <h2>Daytime &amp; Twilight Skies</h2>
+        <div class="gallery">
+            <figure>
+                <img src="../images/soleil.jpg" alt="Solar observation">
+                <figcaption>The Sun</figcaption>
+            </figure>
+            <figure>
+                <img src="../images/sunset.jpg" alt="Sunset">
+                <figcaption>Sunset before observing</figcaption>
+            </figure>
+        </div>
+
+        <h2>Landmarks &amp; Sky Discovery</h2>
+        <div class="gallery">
+            <figure>
+                <img src="../images/systeme.jpg" alt="The solar system">
+                <figcaption>The solar system</figcaption>
+            </figure>
+            <figure>
+                <img src="../images/triangle.jpg" alt="The summer triangle">
+                <figcaption>Summer constellations</figcaption>
+            </figure>
+            <figure>
+                <img src="../images/ourse.png" alt="Ursa Major">
+                <figcaption>Ursa Major (the Big Dipper)</figcaption>
+            </figure>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Astrolub — Maubec (Luberon)
+    </footer>
+
+    <script>
+        document.getElementById('hamburger-btn').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

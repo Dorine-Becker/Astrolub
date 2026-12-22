@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Astrolub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .action-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 16px;
+        }
+        .card-action {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 12px;
+            padding: 14px;
+            text-decoration: none;
+        }
+        .card-action img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="images/logo.png" alt="Logo Astrolub" class="logo-img">
+            <span>Astrolub</span>
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Ouvrir le menu">&#9776;</button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="prestations.html">Prestations</a></li>
+                <li><a href="tarifs.html">Tarifs</a></li>
+                <li><a href="flyer-tarif.html" target="_blank" rel="noopener">Flyer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="en/index.html" class="lang-switch">EN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <img src="images/logo.png" alt="Astrolub" class="hero-logo">
+        <h1>Un beau télescope chez vous</h1>
+
+        <section class="split-section">
+            <div>
+                <p>L'association <strong>Astrolub</strong>, basée dans le Luberon, organise des soirées d'observation astronomique à domicile pour les fêtes entre amis, les gîtes, hôtels, les séminaires d'entreprise ou des événements dans les villages. Nous pouvons intervenir dans le Vaucluse et alentours.</p>
+                <p>Après avoir choisi une date propice, nous préparons un déroulé conforme à vos besoins.</p>
+            </div>
+            <div>
+                <img src="images/portrait.jpg" alt="Olivier Becker - Astrolub" class="portrait-img">
+            </div>
+        </section>
+
+        <h2>Presse &amp; Projet solidaire : Un télescope à l'hôpital</h2>
+        <div class="gallery">
+            <figure>
+                <img src="images/laprovence.png" alt="Article La Provence sur Astrolub">
+                <figcaption>Article de <em>La Provence</em> sur le projet « Un télescope à l'hôpital »</figcaption>
+            </figure>
+            <figure>
+                <img src="images/piano.png" alt="Affiche Piano sous les étoiles">
+                <figcaption>Soirée « Piano sous les étoiles »</figcaption>
+            </figure>
+        </div>
+
+        <p>Découvrez notre cagnotte solidaire destinée à offrir des soirées d'observation aux malades en longue durée, directement à l'hôpital</p>
+        <div class="action-cards">
+            <a href="images/leetchi.pdf" target="_blank" rel="noopener" class="btn-gold card-action">
+                <img src="images/laprovence.png" alt="Article La Provence - Un télescope à l'hôpital">
+                <span>Ouvrir l'affiche « Un télescope à l'hôpital » (PDF)</span>
+            </a>
+            <a href="https://www.leetchi.com/fr/c/telescopes-a-lhopital-1143223?utm_source=copylink&amp;utm_medium=social_sharing" target="_blank" rel="noopener" class="btn-gold card-action">
+                <img src="images/imagedorine.jpg" alt="Cagnotte Leetchi - Un télescope à l'hôpital">
+                <span>Participer au projet Télescope à l'Hôpital</span>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Astrolub — Maubec (Luberon)
+    </footer>
+
+    <script>
+        document.getElementById('hamburger-btn').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

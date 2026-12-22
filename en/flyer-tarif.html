@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyer - Astrolub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Quicksand', 'Segoe UI', sans-serif;
+            background: #eef1f7;
+            color: #161d36;
+            line-height: 1.5;
+        }
+        .no-print {
+            text-align: center;
+            padding: 12px;
+            background: #0a142e;
+            color: #FFD700;
+        }
+        .no-print button {
+            background: #FFD700;
+            color: #050714;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 6px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 16px auto;
+            padding: 18mm 20mm;
+            background: #ffffff;
+            border: 2px solid #d4af37;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            page-break-after: always;
+        }
+        .header-flyer {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+        }
+        .header-flyer img {
+            width: 72px;
+            height: auto;
+            border-radius: 8px;
+        }
+        h1 { font-size: 1.8rem; color: #0a142e; }
+        h2 { font-size: 1.25rem; color: #0a142e; border-left: 4px solid #d4af37; padding-left: 10px; margin: 16px 0 8px 0; }
+        .subtitle { color: #555; font-weight: 600; }
+        .card {
+            border: 1.5px solid #d4af37;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin: 12px 0;
+            background: #fafbfe;
+        }
+        ul { padding-left: 20px; margin-top: 6px; }
+        li { margin-bottom: 4px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        td { padding: 7px 6px; border-bottom: 1px solid #e0d3a0; }
+        td.price { text-align: right; font-weight: 700; color: #0a142e; }
+        .footer-flyer {
+            border-top: 1px solid #d4af37;
+            padding-top: 10px;
+            font-size: 0.9rem;
+            color: #444;
+            display: flex;
+            justify-content: space-between;
+        }
+        @media print {
+            body { background: #fff; }
+            .no-print { display: none; }
+            .page { margin: 0; border: none; width: 100%; min-height: 100vh; }
+        }
+    </style>
+</head>
+<body>
+    <div class="no-print">
+        <span>Astrolub Flyer (1 double-sided A4 sheet)</span>
+        <button onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <!-- FRONT -->
+    <section class="page">
+        <div>
+            <div class="header-flyer">
+                <img src="../images/logo.png" alt="Astrolub Logo">
+                <div>
+                    <h1>ASTROLUB</h1>
+                    <p class="subtitle">A fine telescope at your place — Luberon &amp; Vaucluse</p>
+                </div>
+            </div>
+
+            <p>The <strong>Astrolub</strong> association, based in Maubec (Luberon), organizes mobile astronomical observation evenings for gatherings with friends, holiday rentals, hotels, corporate seminars, or village events.</p>
+
+            <h2>What you can observe</h2>
+            <ul>
+                <li><strong>The Moon</strong>: bright and impressive at high magnification.</li>
+                <li><strong>Saturn or Jupiter</strong>: depending on the season, targets prepared in advance.</li>
+                <li><strong>Deep sky</strong>: distant galaxies, double stars, and clusters under a clear sky.</li>
+            </ul>
+
+            <h2>Program &amp; Highlights</h2>
+            <ul>
+                <li><strong>Short talk / Q&amp;A</strong> at the beginning of the evening to prepare the observation.</li>
+                <li><strong>Laser-guided tour</strong> of famous stars and constellations so you can spot them yourself.</li>
+                <li><strong>Dobsonian telescope (1250 mm focal length)</strong> (option to bring two instruments).</li>
+                <li><strong>Memories</strong>: take close-up photos of the Moon with your smartphone through the eyepiece.</li>
+                <li><strong>Languages</strong>: sessions available in French and English.</li>
+                <li><strong>Buffet / dinner</strong>: possible alongside the evening (arranged by you).</li>
+            </ul>
+
+            <div class="card">
+                <strong>Solidarity project:</strong> discover our initiative <em>"A Telescope at the Hospital"</em> bringing stargazing evenings to long-term hospital patients.
+            </div>
+        </div>
+
+        <div class="footer-flyer">
+            <span>Olivier Becker — +33 6 52 21 61 63</span>
+            <span>astrolub.fr | ovbecker@gmail.com</span>
+        </div>
+    </section>
+
+    <!-- BACK -->
+    <section class="page">
+        <div>
+            <div class="header-flyer">
+                <div>
+                    <h1>Pricing Grid — Seminars &amp; Private Groups</h1>
+                    <p class="subtitle">Astronomical observations and/or talks</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <p><strong>Conditions:</strong> Prices include <strong>VAT (TTC)</strong>, equipment insurance, and travel within a <strong>20 km radius around Coustellet</strong> (for further locations, additional travel fees may apply).</p>
+                <ul>
+                    <li><strong>Weather cancellation:</strong> decided by noon at the latest on the day of the event; in case of bad weather, no fee is charged.</li>
+                    <li><strong>Repeated collaboration:</strong> tailored rate proposed with you.</li>
+                    <li><strong>Children (&lt; 10 yrs):</strong> invited for free (observing through the telescope can sometimes be difficult).</li>
+                    <li><strong>Indicative duration:</strong> between 2 and 5 hours depending on setup and participant interest.</li>
+                    <li><strong>Accessibility:</strong> activity accessible to people with reduced mobility.</li>
+                </ul>
+            </div>
+
+            <h2>Option 1 (max 15 people)</h2>
+            <div class="card">
+                <ul>
+                    <li>1 telescope, 1 guide, single language</li>
+                    <li>Short talk or discussion (optional) to prepare for the observation</li>
+                    <li>Laser-guided tour of famous stars and constellations</li>
+                    <li>Telescope observation (no time limit)</li>
+                    <li>Smartphone photo contest (if the Moon is visible)</li>
+                </ul>
+                <table>
+                    <tr><td>2 to 5 people</td><td class="price">250 €</td></tr>
+                    <tr><td>6 to 10 people</td><td class="price">280 €</td></tr>
+                    <tr><td>11 to 15 people</td><td class="price">320 €</td></tr>
+                </table>
+            </div>
+
+            <h2>Option 2 (up to 40 people)</h2>
+            <div class="card">
+                <ul>
+                    <li>2 telescopes, binoculars</li>
+                    <li>Simultaneous explanations available in French and English</li>
+                    <li>Same program as Option 1</li>
+                </ul>
+                <table>
+                    <tr><td>10 to 20 people</td><td class="price">400 €</td></tr>
+                    <tr><td>Over 20 people</td><td class="price">500 €</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="footer-flyer">
+            <span>Astrolub — Maubec (Luberon)</span>
+            <span>+33 6 52 21 61 63 | astrolub.fr</span>
+        </div>
+    </section>
+</body>
+</html>
