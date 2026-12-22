@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Pages Français -->
+  <url><loc>https://astrolub.fr/</loc></url>
+  <url><loc>https://astrolub.fr/prestations.html</loc></url>
+  <url><loc>https://astrolub.fr/tarifs.html</loc></url>
+  <url><loc>https://astrolub.fr/flyer-tarif.html</loc></url>
+  <url><loc>https://astrolub.fr/contact.html</loc></url>
+
+  <!-- Pages Anglais -->
+  <url><loc>https://astrolub.fr/en/</loc></url>
+  <url><loc>https://astrolub.fr/en/prestations.html</loc></url>
+  <url><loc>https://astrolub.fr/en/tarifs.html</loc></url>
+  <url><loc>https://astrolub.fr/en/flyer-tarif.html</loc></url>
+  <url><loc>https://astrolub.fr/en/contact.html</loc></url>
+</urlset>
